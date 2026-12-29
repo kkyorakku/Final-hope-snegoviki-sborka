@@ -7,11 +7,11 @@
       "description": "первая сборка для лаунчера",
       "minecraft": "1.21.1",
       "loader": "neoforge",
-      "loaderVersion": "21.1.268",
+      "loaderVersion": "21.1.269",
       "ramGb": 8,
-      "version": 7,
+      "version": 8,
       "notes": "",
-      "updatedAt": "2026-12-29T16:19:00.4634484+00:00",
+      "updatedAt": "2026-12-29T16:29:18.7140808+00:00",
       "size": 271929241,
       "modCount": 61
     }
