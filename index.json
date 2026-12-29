@@ -1,4 +1,19 @@
 {
   "format": 1,
-  "packs": []
+  "packs": [
+    {
+      "id": "final-hope-28-12-26-9b36",
+      "name": "Final hope снеговики 28.12.26",
+      "description": "первая сборка для лаунчера",
+      "minecraft": "1.21.1",
+      "loader": "neoforge",
+      "loaderVersion": "21.1.268",
+      "ramGb": 8,
+      "version": 1,
+      "notes": "первая версия сборки!!!",
+      "updatedAt": "2026-12-29T02:25:05.1204043+00:00",
+      "size": 232363864,
+      "modCount": 56
+    }
+  ]
 }
